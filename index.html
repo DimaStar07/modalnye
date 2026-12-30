@@ -22,7 +22,7 @@ var tabs=document.getElementById('tabs'),content=document.getElementById('conten
 var tabsData=['Таблица','Задания'];var cur=0;
 function renderTabs(){tabs.innerHTML='';tabsData.forEach(function(n,i){var b=document.createElement('button');b.textContent=n;b.className=(i===cur?'on':'');b.onclick=function(){cur=i;render();};tabs.appendChild(b);});}
 function render(){renderTabs();var c=content;c.innerHTML='';
- if(cur===0){var d=document.createElement('div');d.innerHTML='<h2>Что meaning чего</h2>';
+ if(cur===0){var d=document.createElement('div');d.innerHTML='<h2>Что значит чего</h2>';
   d.innerHTML+='<div class="card"><b>can / could</b><div class="n">Умение, возможность, просьба. I can swim. Can you help?</div></div>';
   d.innerHTML+='<div class="card"><b>must / have to</b><div class="n">Обязательность, необходимость. You must stop. I have to go.</div></div>';
   d.innerHTML+='<div class="card"><b>should / ought to</b><div class="n">Совет. You should rest. Should I call him?</div></div>';
